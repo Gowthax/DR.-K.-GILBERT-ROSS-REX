@@ -96,6 +96,37 @@ const AcademicProfileSection = () => {
             threshold={0.1}
             className="ap-summary"
           />
+          <div className="ap-resume-action" style={{ marginTop: '28px' }}>
+            <a
+              href="/documents/Dr. K. Gilbert Biotechnology ASP new resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ap-cv-download-btn"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '10px',
+                padding: '12px 24px',
+                background: 'var(--green-deep)',
+                color: '#f2efe9',
+                border: '1px solid var(--border-light)',
+                borderRadius: '4px',
+                fontSize: '0.82rem',
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                textDecoration: 'none',
+                fontWeight: 600,
+                transition: 'all 0.3s ease'
+              }}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Updated Curriculum Vitae (PDF)</span>
+            </a>
+          </div>
         </div>
 
         <div className="thin-rule ap-rule" />

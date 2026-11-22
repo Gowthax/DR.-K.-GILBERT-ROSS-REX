@@ -150,6 +150,84 @@ const ResearchSection = () => {
 
         </div>
 
+        {/* Latest Breakthrough Research Publication */}
+        <div className="rs-breakthrough">
+          <div className="projects-header">
+            <h3 className="ap-sub-heading">FEATURED RESEARCH BREAKTHROUGH</h3>
+          </div>
+          <div className="rs-breakthrough-card">
+            <div className="rs-bt-top">
+              <div className="rs-bt-badge">
+                <span className="rs-bt-dot" />
+                <span>ELSEVIER PEER-REVIEWED PUBLICATION • OCTOBER 2026</span>
+              </div>
+              <span className="rs-bt-if">IMPACT FACTOR: 5.2</span>
+            </div>
+
+            <h3 className="rs-bt-title">
+              Bio-assisted integration of a Co–N/S coordination network with functionalized graphene oxide for supercapacitor and fluorescence sensing applications
+            </h3>
+
+            <p className="rs-bt-authors">
+              M. Kalaiyarasi, Pugalenthi Ramesh*, Sarah A. Alshehri, <strong>K. Gilbert Ross Rex</strong>, K. Gopi, V. Manikandan, Ganesh Koyyad, Tamanna Pradhan
+            </p>
+
+            <div className="rs-bt-journal-bar">
+              <span className="rs-bt-journal">Diamond &amp; Related Materials (Elsevier)</span>
+              <span className="rs-bt-meta">Volume 170 (2026) 114277 • ISSN: 0925-9635</span>
+            </div>
+
+            <p className="rs-bt-summary">
+              A sustainable, eco-friendly strategy constructing a bio-functionalized cobalt–nitrogen/sulfur coordinated graphene hybrid (Bio@Co–N/S@HGO) via <em>Calotropis gigantea</em> latex-mediated functionalization. Demonstrates exceptional pseudocapacitive charge storage delivering <strong>598.4 F g⁻¹</strong> specific capacitance at 10 mV s⁻¹ with ~94% retention after 5000 cycles, alongside selective fluorescence turn-on sensing for <strong>Al³⁺</strong> ions.
+            </p>
+
+            <div className="rs-bt-metrics">
+              <div className="rs-bt-metric">
+                <span className="metric-val">598.4 F g⁻¹</span>
+                <span className="metric-lbl">Specific Capacitance</span>
+              </div>
+              <div className="rs-bt-metric">
+                <span className="metric-val">~94%</span>
+                <span className="metric-lbl">5000-Cycle Retention</span>
+              </div>
+              <div className="rs-bt-metric">
+                <span className="metric-val">2.97 Wh kg⁻¹</span>
+                <span className="metric-lbl">Energy Density</span>
+              </div>
+              <div className="rs-bt-metric">
+                <span className="metric-val">Al³⁺ Selective</span>
+                <span className="metric-lbl">Fluorescence Sensor</span>
+              </div>
+            </div>
+
+            <div className="rs-bt-actions">
+              <a
+                href="/documents/Bio-assisted Co-NS Graphene Oxide Supercapacitor.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rs-bt-btn primary"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                  <polyline points="10 9 9 9 8 9" />
+                </svg>
+                <span>Read Full Research Paper (PDF)</span>
+              </a>
+              <a
+                href="https://doi.org/10.1016/j.diamond.2026.114277"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rs-bt-btn secondary"
+              >
+                <span>Elsevier ScienceDirect DOI ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         {/* Funded Projects */}
         <div className="rs-projects">
           <div className="projects-header">
