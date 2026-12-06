@@ -67,8 +67,8 @@ const ImpactSection = () => {
   }, []);
 
   const stats = [
-    { number: '28', suffix: '', label: 'PUBLICATIONS', desc: 'Journal articles, book chapters & reviews' },
-    { number: '2', suffix: '', label: 'GRANTED PATENTS', desc: 'Indian Patents — Biotechnology innovations' },
+    { number: '31', suffix: '', label: 'PUBLICATIONS', desc: 'Journal articles, book chapters & reviews' },
+    { number: '5', suffix: '', label: 'PATENTS', desc: 'Indian Patents — Biotechnology innovations' },
     { number: '42', suffix: '+', label: 'RESEARCHERS GUIDED', desc: 'UG + PG research scholars mentored' },
     { number: '8', suffix: '+', label: 'YEARS EXPERIENCE', desc: 'Academic teaching & research career' },
   ];

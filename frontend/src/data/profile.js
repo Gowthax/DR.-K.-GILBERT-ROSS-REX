@@ -20,8 +20,8 @@ export const profileData = {
     "Plant & Environmental Biotechnology"
   ],
   stats: [
-    { label: "Research Publications", value: "28" },
-    { label: "Granted Patents", value: "2" },
+    { label: "Research Publications", value: "31" },
+    { label: "Patents", value: "5" },
     { label: "UG + PG Researchers Guided", value: "42" },
     { label: "Years Academic Experience", value: "8+" }
   ],
